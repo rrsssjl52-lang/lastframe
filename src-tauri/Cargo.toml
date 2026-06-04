@@ -1,0 +1,17 @@
+[package]
+name = "lastframe"
+version = "0.1.0"
+description = "A desktop wrapper for the LastFrame video last-frame extractor."
+authors = ["LastFrame contributors"]
+edition = "2021"
+license = "MIT"
+
+[lib]
+name = "lastframe_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
