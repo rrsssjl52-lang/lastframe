@@ -2,11 +2,11 @@
 
 LastFrame is a web and desktop video last-frame extractor. Drop a video into the app, preview the rendered final frame, inspect the original PNG, and save one or all extracted frames without uploading the video anywhere.
 
-## Demo And Downloads
+## 下载使用
 
-- Online demo: deploy this repository to Vercel, then place the demo URL here.
-- Windows installer: publish `LastFrame_0.1.0_x64-setup.exe` in GitHub Releases.
-- Portable Windows app: optionally publish `lastframe.exe` in GitHub Releases.
+- Windows 安装版：[下载最新版](https://github.com/rrsssjl52-lang/lastframe/releases/latest)
+- Windows 免安装版：[下载最新版](https://github.com/rrsssjl52-lang/lastframe/releases/latest)
+- 源代码：[GitHub 仓库](https://github.com/rrsssjl52-lang/lastframe)
 
 ## Features
 
@@ -108,3 +108,4 @@ If FFmpeg support is added later for full container compatibility, revisit licen
 Do not commit generated or local-only files such as `node_modules/`, `dist/`, `src-tauri/target/`, `src-tauri/gen/`, installers, or local launch `.bat` files. They are ignored in `.gitignore` and can be regenerated with the commands above.
 
 For the full publish checklist, see [PUBLISHING.md](./PUBLISHING.md).
+
